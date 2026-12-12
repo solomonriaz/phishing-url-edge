@@ -1,0 +1,6 @@
+{
+  // Deploy with: npx wrangler deploy (from this folder)
+  "name": "phishing-url-edge",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01"
+}

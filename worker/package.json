@@ -1,0 +1,13 @@
+{
+  "name": "phishing-url-edge-worker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node --test test/parity.test.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.169.1"
+  }
+}
