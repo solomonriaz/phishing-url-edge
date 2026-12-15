@@ -1,5 +1,7 @@
 # phishing-url-edge
 
+[![tests](https://github.com/solomonriaz/phishing-url-edge/actions/workflows/tests.yml/badge.svg)](https://github.com/solomonriaz/phishing-url-edge/actions/workflows/tests.yml)
+
 A phishing detector small enough to run inside a Cloudflare Worker. It looks
 only at a URL's hostname, scores it with a logistic regression over hashed
 character n-grams, and answers in the same request: no model server, no
@@ -63,6 +65,7 @@ shortcut would flag. To remove it:
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
+pip install pytest && pytest -q   # unit tests, no data needed
 python scripts/download.py   # fetches the dataset into data/
 python train.py              # writes metrics.json, model/, worker/test/fixture.json
 node --test worker/test/parity.test.mjs
