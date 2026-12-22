@@ -11,6 +11,11 @@ The more interesting part is the evaluation. On this dataset a model can
 score 99.9% without learning anything about phishing, and this repo shows
 why and what is left once that shortcut is removed.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg">
+  <img src="assets/results-light.svg" alt="Without the dataset's shortcut, accuracy is 87.7%. one-line shortcut rule 99.7%; model on the raw URL 99.9%; always guess “legitimate” 53.8%; length, digits, hyphens, dots 78.7%; hostname model (shipped) 87.7%">
+</picture>
+
 ## Results
 
 From `metrics.json`, produced by `python train.py`. Phishing is the positive
